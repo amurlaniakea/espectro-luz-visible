@@ -18,7 +18,7 @@ Simulador educativo, visual y **sin dependencias** (HTML, CSS y JavaScript plano
 - **Conversor λ · f · E**: a partir de cualquiera de las tres magnitudes calcula las otras dos, la región del espectro y el color (HEX) si es visible. Usa c = λ·f y E = h·f.
 - **Espectro visible** con los siete tramos de color (380–750 nm).
 - **Prisma y dispersión**: la luz blanca se abre en colores según n(λ) (modelo de Cauchy aproximado de vidrio BK7; la dispersión se amplía ×8 para verla).
-- **Espectros atómicos**: líneas de emisión y absorción de H, He, Li, Na, Ne y Hg.
+- **Espectros atómicos**: líneas de emisión y absorción de H, He, Li, Ne, Na, Mg, Ca, Ba y Hg.
 - **Corrimiento al rojo cosmológico (z)**: λ_obs = λ_emit·(1+z), tamaño relativo del universo, tiempo de retrospección (ΛCDM plano simplificado: H0 = 70 km/s/Mpc, Ωm = 0,3, ΩΛ = 0,7) y gráficas.
 - **Guía para estudiantes y profesorado** con explicaciones y actividades de aula.
 
@@ -48,7 +48,7 @@ Educational, highly visual, **dependency-free** simulator (plain HTML, CSS and J
 - **λ · f · E converter**: from any one quantity it computes the other two, the spectrum region and the colour (HEX) when visible, using c = λ·f and E = h·f.
 - **Visible spectrum** with its seven colour bands (380–750 nm).
 - **Prism and dispersion**: white light fans out according to n(λ) (approximate BK7 Cauchy model; dispersion is magnified ×8 for visibility).
-- **Atomic spectra**: emission and absorption lines of H, He, Li, Na, Ne and Hg.
+- **Atomic spectra**: emission and absorption lines of H, He, Li, Ne, Na, Mg, Ca, Ba and Hg.
 - **Cosmological redshift (z)**: λ_obs = λ_emit·(1+z), relative size of the universe, lookback time (simplified flat ΛCDM: H0 = 70 km/s/Mpc, Ωm = 0.3, ΩΛ = 0.7) and charts.
 - **Guide for students and teachers** with explanations and classroom activities.
 
@@ -78,7 +78,7 @@ Simulateur éducatif, très visuel et **sans dépendances** (HTML, CSS et JavaSc
 - **Convertisseur λ · f · E** : à partir de l'une des trois grandeurs, il calcule les deux autres, la région du spectre et la couleur (HEX) si elle est visible, avec c = λ·f et E = h·f.
 - **Spectre visible** avec ses sept bandes de couleur (380–750 nm).
 - **Prisme et dispersion** : la lumière blanche s'étale selon n(λ) (modèle de Cauchy approché du verre BK7 ; dispersion amplifiée ×8 pour la visibilité).
-- **Spectres atomiques** : raies d'émission et d'absorption de H, He, Li, Na, Ne et Hg.
+- **Spectres atomiques** : raies d'émission et d'absorption de H, He, Li, Ne, Na, Mg, Ca, Ba et Hg.
 - **Décalage vers le rouge cosmologique (z)** : λ_obs = λ_émise·(1+z), taille relative de l'univers, temps de regard en arrière (ΛCDM plat simplifié : H0 = 70 km/s/Mpc, Ωm = 0,3, ΩΛ = 0,7) et graphiques.
 - **Guide pour élèves, étudiants et enseignants** avec explications et activités en classe.
 
