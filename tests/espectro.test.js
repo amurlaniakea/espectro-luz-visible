@@ -96,3 +96,22 @@ test('README trilingüe', () => {
   const r = read('README.md');
   for (const s of ['## Español', '## English', '## Français']) assert.ok(r.includes(s), s);
 });
+
+test('líneas atómicas: seis elementos, dentro del visible y ordenadas', () => {
+  const dummy = new Proxy(function () {}, {
+    get: (t, k) => (k === Symbol.toPrimitive ? (h) => (h === 'number' ? 0 : 'H') : dummy),
+    set: () => true, apply: () => dummy });
+  const ctx = vm.createContext({ document: { getElementById: () => dummy,
+    querySelectorAll: () => [], documentElement: { dataset: {} } }, Math, parseFloat, Number });
+  vm.runInContext(read('js/physics.js') + '\n' + read('js/app.js'), ctx);
+  const L = vm.runInContext('L', ctx), EL = vm.runInContext('EL', ctx);
+  assert.deepEqual(Object.keys(L), ['H', 'He', 'Li', 'Na', 'Ne', 'Hg']);
+  assert.deepEqual(Object.keys(EL), Object.keys(L));
+  const html = read('index.html');
+  for (const e of Object.keys(L)) {
+    assert.ok(html.includes(`<option value="${e}">`), e);
+    assert.equal(EL[e].length, 3, e);
+    L[e].forEach((w, i) => { assert.ok(w >= 380 && w <= 750, `${e} ${w}`); if (i) assert.ok(w > L[e][i - 1], `${e} orden`); });
+  }
+  near(L.Hg[3], 577.0, 0.1); near(L.Li[2], 670.8, 0.1); near(L.Na[1], 589.0, 0.1);
+});
