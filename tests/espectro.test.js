@@ -117,3 +117,9 @@ test('líneas atómicas: doce elementos y cuatro moléculas, dentro del visible 
   }
   near(L.Hg[3], 577.0, 0.1); near(L.Ca[0], 422.7, 0.1); near(L.Mg[0], 516.7, 0.1); near(L.Ba[0], 553.5, 0.1); near(L.Li[2], 670.8, 0.1); near(L.Na[0], 589.0, 0.1); near(L.Cu[0], 510.6, 0.1); near(L.Zn[3], 636.2, 0.1); near(L.Cd[4], 643.8, 0.1); near(L.H[6], 656.3, 0.1); near(M.C2[2], 516.5, 0.1);
 });
+
+test('el README muestra la captura y es un PNG válido', () => {
+  assert.match(read('README.md'), /!\[[^\]]*\]\(docs\/captura\.png\)/);
+  const buf = fs.readFileSync(path.join(root, 'docs/captura.png'));
+  assert.deepEqual([...buf.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+});

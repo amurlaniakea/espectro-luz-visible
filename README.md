@@ -8,6 +8,8 @@
 
 **Demo / Live / Démo:** https://amurlaniakea.github.io/espectro-luz-visible/
 
+![Espectro Electromagnético y Luz Visible — captura de la web / web screenshot / capture du site](docs/captura.png)
+
 [Español](#español) · [English](#english) · [Français](#français)
 
 ## Español
